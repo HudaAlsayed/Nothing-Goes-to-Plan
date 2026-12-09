@@ -1,0 +1,29 @@
+MISTAKE 1
+- What the AI says:
+The AI says that all private-sector employees under 35 are eligible for the Young Traveller Grant, which covers part of their rent.
+
+- What the portal says (section §2):
+The Young Traveller Grant is for young people under 30 who are in an apprenticeship or vocational training. They must be enrolled in a training centre or have an ongoing apprenticeship contract and rent near their training location or host company.
+
+- How I found out:
+I compared the AI's answer with section §2 of the Official Benefits Portal. I found that the grant has specific age and training requirements, not just private-sector employment.
+---------------------------------------------------------------------------------------------------
+MISTAKE 2
+- What the AI says:
+The AI says that families with two dependent children can claim the Large Family Bonus to receive a refund of their moving costs.
+
+- What the portal says (section §3):
+The Large Family Bonus is available to families with at least 3 dependent children, with the youngest child born less than 2 years ago or expected. The move must take place within the specified period, and income conditions apply.
+
+- How I found out:
+I checked section §3 of the Official Benefits Portal and compared its eligibility requirements with the household information. The household has only two children, so it does not meet the minimum requirement.
+-----------------------------------------------------------------------------------------------
+MISTAKE 3
+- What the AI says:
+The AI claims that families moving for work can receive a Family Mobility tax credit equal to 25% of moving costs, capped at €2,000, by declaring it in box 7MF.
+
+- What the portal says (section §5):
+Section §5 describes the Moving Costs Deduction offered by the Galactic Tax Administration. Employees who move because their workplace changes can deduct actual moving expenses instead of the standard 10% allowance, provided they keep their receipts. The portal also states that no other moving benefit is currently offered.
+
+- How I found out:
+I searched the official portal's tax and moving benefits sections. I found no Family Mobility tax credit or reference to box 7MF. Instead, section §5 describes a deduction based on actual expenses.

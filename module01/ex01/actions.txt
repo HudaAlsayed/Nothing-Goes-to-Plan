@@ -1,0 +1,11 @@
+# AUBE Project – Pending Actions
+
+| Action | Owner | Deadline |
+|---|---|---|
+| Prepare the 3D renders of the three lamps in matt brass | Sofia Reyes | In 3 days |
+| Produce the 3 matt brass prototypes | Thomas Petit | In 9 days |
+| Confirm the exact quantity of glass globes needed | Project Manager (You) | In 4 days |
+| Update the AUBE packaging files with the new Bazar Betelgeuse logo and brand guidelines | Sofia Reyes | To be confirmed with the project manager |
+| Obtain Helena's approval of the updated packaging before printing | Project Manager (You) / Helena Brandt | Before printing |
+| Confirm the proposed order quantity and delivery arrangement with Helena | Project Manager (You) | Within the next few days |
+| Prepare the AUBE project status update, including schedule, risks and recommendations | Project Manager (You) | Before the management committee meeting in 3 days, at 9 AM |
